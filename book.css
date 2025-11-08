@@ -1,0 +1,38 @@
+body{
+
+background-image: url(https://hblimg.mmtcdn.com/content/hubble/img/destimg/mmt/destination/m_havelock_tv_destination_img_2_l_631_948.jpg);
+background-size: cover;
+}
+
+.s{
+    margin-bottom: 900px;
+   text-decoration: none;
+    display: inline;
+}
+
+nav {
+  background-color: transparent;
+  padding: 15px 30px;
+  text-align: right;
+  
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration:underline}

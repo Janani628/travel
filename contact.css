@@ -1,0 +1,115 @@
+.as{
+    background-color: rgb(175, 133, 213);
+}
+
+
+body {
+  background-color: #f8f8f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.faq-section {
+  max-width: 800px;
+  width: 100%;
+}
+
+.faq-section h1 {
+  font-size: 20px;
+  color: #666;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.faq-section h2 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.faq-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.faq-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 24px;
+  color: #ff6633;
+  background: #fff0e6;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.faq-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.faq-content p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.ab{
+  margin-bottom: 900px;
+  display: inline;
+}
+.crl{
+font-size: xx-large;
+font-style: bold;
+margin-left: 900px;
+color: black;
+}
+
+nav {
+  background-color: transparent;
+  padding: 15px 30px;
+  text-align: right;
+  
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
